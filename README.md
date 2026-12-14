@@ -26,9 +26,9 @@ I have worked across research, consulting, and security environments, including 
 | Certification | Status | Verification |
 |---------------|--------|--------------|
 | **[AWS Certified AI Practitioner](https://www.credly.com/earner/earned/badge/4ffd145b-7756-4b48-abf6-6048730a7b86)** | ✅ Earned (August 2026) | [Credly Badge](https://www.credly.com/earner/earned/badge/4ffd145b-7756-4b48-abf6-6048730a7b86) |
-| **AWS Certified Solutions Architect – Associate** | 🎯 In Progress (Target: November 2026) | — |
-| **CompTIA Network+** | 🎯 Planned (Target: January 2027) | — |
-| **CompTIA Security+** | 🎯 Planned (Target: January 2027) | — |
+| **AWS Certified Solutions Architect – Associate** | 🎯 In Progress (Target: February 2027) | — |
+| **CompTIA Network+** | 🎯 Planned (Target: July 2027) | — |
+| **CompTIA Security+** | 🎯 Planned (Target: July 2027) | — |
 
 ### [AWS Certified AI Practitioner](https://www.credly.com/earner/earned/badge/4ffd145b-7756-4b48-abf6-6048730a7b86)
 
